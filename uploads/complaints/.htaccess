@@ -1,0 +1,12 @@
+# Blokir eksekusi skrip apapun di folder ini
+<FilesMatch "\.(php|phtml|php3|php4|php5|php7|phps|cgi|pl|py|sh|exe|htaccess)$">
+    Require all denied
+</FilesMatch>
+
+# Pastikan hanya file gambar yang bisa diakses
+<FilesMatch "\.(jpg|jpeg|png|webp)$">
+    Require all granted
+</FilesMatch>
+
+# Nonaktifkan index directory
+Options -Indexes
